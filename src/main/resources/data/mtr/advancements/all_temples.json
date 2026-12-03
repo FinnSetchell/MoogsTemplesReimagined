@@ -1,0 +1,108 @@
+{
+  "parent": "mtr:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_golden_apple",
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.mtr.all_temples.title",
+      "fallback": "Pilgrim's progress"
+    },
+    "description": {
+      "translate": "advancements.mtr.all_temples.description",
+      "fallback": "Discover all five temples, Stronghold included"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "desert_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:desert_temple",
+            "structures": [
+              "mtr:desert_temple"
+            ]
+          }
+        }
+      }
+    },
+    "jungle_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:jungle_temple",
+            "structures": [
+              "mtr:jungle_temple"
+            ]
+          }
+        }
+      }
+    },
+    "nether_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:nether_temple",
+            "structures": [
+              "mtr:nether_temple"
+            ]
+          }
+        }
+      }
+    },
+    "stronghold": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:stronghold",
+            "structures": [
+              "mtr:stronghold"
+            ]
+          }
+        }
+      }
+    },
+    "badlands_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:badlands_temple",
+            "structures": [
+              "mtr:badlands_temple"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "desert_temple"
+    ],
+    [
+      "jungle_temple"
+    ],
+    [
+      "nether_temple"
+    ],
+    [
+      "stronghold"
+    ],
+    [
+      "badlands_temple"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

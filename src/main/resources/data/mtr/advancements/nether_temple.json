@@ -1,0 +1,41 @@
+{
+  "parent": "mtr:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:gilded_blackstone",
+      "id": "minecraft:gilded_blackstone"
+    },
+    "title": {
+      "translate": "advancements.mtr.nether_temple.title",
+      "fallback": "Some like it hot"
+    },
+    "description": {
+      "translate": "advancements.mtr.nether_temple.description",
+      "fallback": "Discover the Nether Temple, the rarest temple of all"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "nether_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:nether_temple",
+            "structures": [
+              "mtr:nether_temple"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "nether_temple"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "parent": "mtr:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye",
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancements.mtr.stronghold.title",
+      "fallback": "Way down we go.."
+    },
+    "description": {
+      "translate": "advancements.mtr.stronghold.description",
+      "fallback": "Find your way into the reimagined Stronghold"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "stronghold": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:stronghold",
+            "structures": [
+              "mtr:stronghold"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "stronghold"
+    ]
+  ]
+}

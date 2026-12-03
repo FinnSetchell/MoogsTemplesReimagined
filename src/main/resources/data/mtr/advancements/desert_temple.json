@@ -1,0 +1,41 @@
+{
+  "parent": "mtr:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:chiseled_sandstone",
+      "id": "minecraft:chiseled_sandstone"
+    },
+    "title": {
+      "translate": "advancements.mtr.desert_temple.title",
+      "fallback": "Pharaoh enough"
+    },
+    "description": {
+      "translate": "advancements.mtr.desert_temple.description",
+      "fallback": "Discover the Desert Temple, if the pharaoh lets you in"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "desert_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mtr:desert_temple",
+            "structures": [
+              "mtr:desert_temple"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "desert_temple"
+    ]
+  ]
+}
