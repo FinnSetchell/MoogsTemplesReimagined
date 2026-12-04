@@ -5,7 +5,7 @@
     },
     "title": {
       "translate": "advancements.mtr.root.title",
-      "fallback": "Temple run"
+      "fallback": "Moog's Temples Reimagined"
     },
     "description": {
       "translate": "advancements.mtr.root.description",
