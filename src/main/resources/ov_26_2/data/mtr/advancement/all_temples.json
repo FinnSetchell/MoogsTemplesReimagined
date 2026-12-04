@@ -1,0 +1,132 @@
+{
+  "parent": "mtr:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.mtr.all_temples.title",
+      "fallback": "Pilgrim's progress"
+    },
+    "description": {
+      "translate": "advancements.mtr.all_temples.description",
+      "fallback": "Discover all five temples, Stronghold included"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "desert_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mtr:desert_temple"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mtr:jungle_temple"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "nether_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mtr:nether_temple"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "stronghold": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mtr:stronghold"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "badlands_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mtr:badlands_temple"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "desert_temple"
+    ],
+    [
+      "jungle_temple"
+    ],
+    [
+      "nether_temple"
+    ],
+    [
+      "stronghold"
+    ],
+    [
+      "badlands_temple"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}
