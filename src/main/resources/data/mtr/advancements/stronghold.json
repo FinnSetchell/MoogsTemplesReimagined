@@ -7,7 +7,7 @@
     },
     "title": {
       "translate": "advancements.mtr.stronghold.title",
-      "fallback": "Way down we go.."
+      "fallback": "Way down we go..."
     },
     "description": {
       "translate": "advancements.mtr.stronghold.description",
