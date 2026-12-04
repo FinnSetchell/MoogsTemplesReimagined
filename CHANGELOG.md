@@ -2,7 +2,7 @@
 
 ---
 
-## [2.0.5]
+## [2.1.0]
 
 ### Added
 - Temple chests can hold maps to the other temples, and the stronghold's library can hold maps to the jungle and badlands temples
