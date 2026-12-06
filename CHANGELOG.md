@@ -2,6 +2,11 @@
 
 ---
 
+## [Unreleased]
+
+### Changed
+- The stronghold's end portal now starts with a few eyes of ender already in it, like vanilla's
+
 ## [2.1.0]
 
 ### Added
