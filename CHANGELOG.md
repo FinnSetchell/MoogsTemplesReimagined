@@ -2,7 +2,10 @@
 
 ---
 
-## [Unreleased]
+## [2.1.1]
+
+### Added
+- Now works on Minecraft 26.4
 
 ### Changed
 - The stronghold's end portal now starts with a few eyes of ender already in it, like vanilla's
